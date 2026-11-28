@@ -1,0 +1,6 @@
+// Project-wide build settings (set as the base configuration of the OutLoud project).
+// Keys, backend URLs and the signing team live in Secrets.xcconfig, which is gitignored:
+//   cp Secrets.example.xcconfig Secrets.xcconfig
+// The values reach the app through OutLoud/Info.plist ($(SUPABASE_URL) etc.) and are read by AppConfig.swift.
+
+#include? "Secrets.xcconfig"

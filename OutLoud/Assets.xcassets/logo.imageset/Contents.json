@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "Flux_Dev_bold_acrylic_painting_dark_background_central_glowing_3.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "Flux_Dev_bold_acrylic_painting_dark_background_central_glowing_3 1.jpg",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "Flux_Dev_bold_acrylic_painting_dark_background_central_glowing_3 2.jpg",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
